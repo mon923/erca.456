@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Water Access System (Low-Cost + Scalable)</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import and dark mode base */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        :root {
+            --primary-color: #22c55e; /* Emerald Green */
+            --secondary-color: #38bdf8; /* Sky Blue */
+            --dark-bg: #1f2937; /* Dark Gray BG */
+            --card-bg: #374151; /* Slightly lighter gray for cards */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark-bg);
+            color: white;
+        }
+        .container-custom {
+            max-width: 1200px;
+        }
+        /* Custom scrollbar for aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--dark-bg);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header Section -->
+    <header class="bg-gray-900 shadow-xl sticky top-0 z-10">
+        <div class="container-custom mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-white">AquaSol</h1>
+            <nav class="space-x-4 hidden sm:block">
+                <a href="#problem" class="text-gray-300 hover:text-white transition duration-300">Problem</a>
+                <a href="#solution" class="text-gray-300 hover:text-white transition duration-300">Solution</a>
+                <a href="#components" class="text-gray-300 hover:text-white transition duration-300">Components</a>
+                <a href="#impact" class="bg-emerald-500 hover:bg-emerald-600 text-white py-2 px-4 rounded-full font-semibold transition duration-300">Get Involved</a>
+            </nav>
+            <!-- Mobile Menu Placeholder -->
+            <button class="sm:hidden text-white text-2xl">&#9776;</button>
+        </div>
+    </header>
+
+    <main class="container-custom mx-auto p-4 md:p-8">
+
+        <!-- Hero Section -->
+        <section class="text-center py-16 md:py-24 bg-gray-800 rounded-xl shadow-2xl mb-12">
+            <p class="text-lg font-medium text-emerald-400 mb-2 uppercase tracking-widest">Innovation for Humanity</p>
+            <h2 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                Safe Water for <span class="text-sky-400">2 Billion</span> People.
+            </h2>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-8">
+                Introducing **AquaSol**: The low-cost, scalable, solar-powered water purification system built using local materials.
+            </p>
+            <a href="#solution" class="inline-block bg-emerald-500 hover:bg-emerald-600 text-white text-xl font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
+                Explore the Technology &rarr;
+            </a>
+        </section>
+
+        <!-- Problem Section -->
+        <section id="problem" class="my-16">
+            <h3 class="text-4xl font-extrabold text-center mb-10 text-emerald-400">The Problem: A Global Crisis</h3>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg transform hover:scale-[1.02] transition duration-300">
+                    <div class="text-5xl mb-4">💧</div>
+                    <h4 class="text-2xl font-semibold mb-2">2 Billion People</h4>
+                    <p class="text-gray-300">Lack access to safely managed drinking water services worldwide.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg transform hover:scale-[1.02] transition duration-300">
+                    <div class="text-5xl mb-4">🦠</div>
+                    <h4 class="text-2xl font-semibold mb-2">Contamination & Disease</h4>
+                    <p class="text-gray-300">Unsafe water leads to cholera, dysentery, typhoid, and other deadly diseases.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg transform hover:scale-[1.02] transition duration-300">
+                    <div class="text-5xl mb-4">💰</div>
+                    <h4 class="text-2xl font-semibold mb-2">High-Cost Barriers</h4>
+                    <p class="text-gray-300">Existing solutions are often too expensive or complex for remote and low-resource communities.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section - Conceptual Design -->
+        <section id="solution" class="my-16">
+            <h3 class="text-4xl font-extrabold text-center mb-10 text-sky-400">The AquaSol Solution: Solar Distillation</h3>
+
+            <div class="bg-gray-700 p-8 rounded-xl shadow-2xl">
+                <div class="md:flex md:space-x-8">
+                    <div class="md:w-1/2">
+                        <h4 class="text-3xl font-bold mb-4">How it Works: Passive Purification</h4>
+                        <p class="text-gray-300 mb-6">
+                            AquaSol utilizes the principle of **Solar Water Distillation** (or a Solar Still). This method mimics nature's water cycle to purify almost any source water (brackish, contaminated, greywater) into safe, potable distilled water.
+                        </p>
+                        <ul class="space-y-3 text-lg">
+                            <li class="flex items-start">
+                                <span class="text-emerald-400 font-bold mr-3 text-2xl">&bull;</span>
+                                <p><strong>Evaporation:</strong> Solar energy heats the contaminated water, turning it into steam. Impurities (salts, heavy metals, pathogens) are left behind.</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-400 font-bold mr-3 text-2xl">&bull;</span>
+                                <p><strong>Condensation:</strong> The steam rises and contacts the cool glass/plastic cover, condensing into pure liquid water droplets.</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-400 font-bold mr-3 text-2xl">&bull;</span>
+                                <p><strong>Collection:</strong> The pure water runs down the cover into a collection trough, providing clean water.</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:w-1/2 mt-8 md:mt-0">
+                        <!-- Placeholder Diagram -->
+                        <div class="bg-gray-600 p-4 rounded-lg flex items-center justify-center h-full min-h-64">
+                            <p class="text-gray-300 text-center">
+                                [Image of solar-powered water still diagram]
+                                <br>
+                                *Conceptual Diagram of a Single-Sloped Solar Still.*
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Components & Scalability Section -->
+        <section id="components" class="my-16">
+            <h3 class="text-4xl font-extrabold text-center mb-10 text-emerald-400">Low-Cost & Local Components</h3>
+            <p class="text-center text-xl max-w-3xl mx-auto mb-12 text-gray-300">
+                The key to scalability is minimizing reliance on imported, high-tech components. AquaSol uses easily sourced materials.
+            </p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Component Card 1 -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-xl border-t-4 border-sky-500">
+                    <h4 class="text-2xl font-bold mb-2">Absorber Tray (Black Body)</h4>
+                    <p class="text-gray-400 mb-3">Function: Maximize solar heat absorption.</p>
+                    <p>Material: Black-painted metal sheet, recycled plastic/concrete, or dark cloth.</p>
+                </div>
+                <!-- Component Card 2 -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-xl border-t-4 border-sky-500">
+                    <h4 class="text-2xl font-bold mb-2">Transparent Cover</h4>
+                    <p class="text-gray-400 mb-3">Function: Allows sunlight in, traps heat (Greenhouse effect), and provides a condensation surface.</p>
+                    <p>Material: Standard glass pane or UV-stable plastic sheeting (locally available).</p>
+                </div>
+                <!-- Component Card 3 -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-xl border-t-4 border-sky-500">
+                    <h4 class="text-2xl font-bold mb-2">Insulation & Housing</h4>
+                    <p class="text-gray-400 mb-3">Function: Reduces heat loss to the environment, maximizing efficiency.</p>
+                    <p>Material: Local straw/hay, rice husks, wood chips, or simple wooden frame.</p>
+                </div>
+                <!-- Component Card 4 -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-xl border-t-4 border-sky-500">
+                    <h4 class="text-2xl font-bold mb-2">Collection Trough</h4>
+                    <p class="text-gray-400 mb-3">Function: Gathers the distilled water.</p>
+                    <p>Material: Bamboo, PVC piping, or simple molded plastic.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Real-Time Data Simulation Panel -->
+        <section class="my-16 bg-gray-900 p-8 rounded-xl shadow-2xl">
+            <h3 class="text-3xl font-extrabold mb-8 text-sky-400 text-center">AquaSol Monitoring: Real-Time Status</h3>
+            <p class="text-center text-gray-400 mb-8">Simulated sensor data showing the purification process in action.</p>
+
+            <div class="grid md:grid-cols-4 gap-6 text-center">
+                <!-- Card 1: Solar Intensity -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <p class="text-sm uppercase text-gray-400">Solar Intensity</p>
+                    <p id="intensity" class="text-4xl font-black text-yellow-500 mt-2">-- W/m²</p>
+                </div>
+                <!-- Card 2: Water Temperature -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <p class="text-sm uppercase text-gray-400">Evaporation Temp</p>
+                    <p id="temperature" class="text-4xl font-black text-red-500 mt-2">-- °C</p>
+                </div>
+                <!-- Card 3: Output Quality (TDS) -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <p class="text-sm uppercase text-gray-400">Output Quality (TDS)</p>
+                    <p id="tds" class="text-4xl font-black text-emerald-500 mt-2">-- PPM</p>
+                </div>
+                <!-- Card 4: Daily Yield -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <p class="text-sm uppercase text-gray-400">Simulated Daily Yield</p>
+                    <p id="yield" class="text-4xl font-black text-sky-500 mt-2">-- L/Day</p>
+                </div>
+            </div>
+
+            <div id="status-message" class="text-center mt-6 text-xl font-semibold text-gray-300">
+                <span class="text-yellow-400">Initializing system...</span>
+            </div>
+        </section>
+
+
+        <!-- Impact & Call to Action Section -->
+        <section id="impact" class="my-16 text-center">
+            <h3 class="text-4xl font-extrabold mb-6 text-sky-400">The Impact: Sustainable Development</h3>
+            <p class="text-xl max-w-4xl mx-auto mb-12 text-gray-300">
+                Beyond providing clean water, this low-cost, decentralized technology empowers local communities, improves public health, and reduces the need for firewood or electricity in the purification process.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <div class="p-6 bg-gray-800 rounded-xl shadow-xl">
+                    <div class="text-4xl text-emerald-500 mb-3">HEALTH</div>
+                    <h4 class="text-2xl font-semibold mb-2">Reduce Waterborne Disease</h4>
+                    <p class="text-gray-300">Directly addresses the leading cause of illness in developing regions by providing pathogen-free water.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-xl">
+                    <div class="text-4xl text-emerald-500 mb-3">ECONOMIC</div>
+                    <h4 class="text-2xl font-semibold mb-2">Sustainable Local Production</h4>
+                    <p class="text-gray-300">The use of local materials and labor creates economic opportunities and reduces operational costs.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-xl">
+                    <div class="text-4xl text-emerald-500 mb-3">ENVIRONMENTAL</div>
+                    <h4 class="text-2xl font-semibold mb-2">Zero Carbon Footprint</h4>
+                    <p class="text-gray-300">Relies solely on passive solar energy, eliminating the need for fossil fuels or grid electricity.</p>
+                </div>
+            </div>
+
+            <div class="mt-16">
+                <h4 class="text-3xl font-bold mb-4">Join the Movement</h4>
+                <p class="text-lg text-gray-300 mb-6">Support our mission to deploy AquaSol systems globally.</p>
+                <button class="bg-sky-500 hover:bg-sky-600 text-white text-2xl font-bold py-4 px-10 rounded-full transition duration-300 transform hover:scale-105 shadow-xl">
+                    Partner or Donate
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 p-8 mt-12">
+        <div class="container-custom mx-auto text-center text-gray-400">
+            <p>&copy; 2025 AquaSol Initiative. Designing for a Thirsty World.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- JavaScript for Simulation Panel ---
+
+        const intensityEl = document.getElementById('intensity');
+        const tempEl = document.getElementById('temperature');
+        const tdsEl = document.getElementById('tds');
+        const yieldEl = document.getElementById('yield');
+        const statusEl = document.getElementById('status-message');
+
+        // Function to generate realistic (simulated) data for a solar still
+        function generateSensorData() {
+            // 1. Solar Intensity (W/m2) - Simulating cloud cover/time of day
+            const baseIntensity = 800;
+            const fluctuation = (Math.random() - 0.5) * 200; // +/- 100
+            const currentIntensity = Math.max(0, Math.round(baseIntensity + fluctuation));
+            intensityEl.textContent = `${currentIntensity} W/m²`;
+
+            // 2. Evaporation Temperature (°C) - Dependent on intensity
+            let baseTemp = 45;
+            if (currentIntensity > 750) {
+                baseTemp = 60; // Hot day
+                statusEl.innerHTML = '<span class="text-emerald-400">Optimal Operation: High Purification Rate.</span>';
+            } else if (currentIntensity < 500) {
+                baseTemp = 30; // Cloudy
+                statusEl.innerHTML = '<span class="text-yellow-400">Reduced Operation: Low Solar Intensity.</span>';
+            } else {
+                statusEl.innerHTML = '<span class="text-sky-400">Normal Operation.</span>';
+            }
+
+            const tempFluctuation = (Math.random() - 0.5) * 5; // +/- 2.5
+            const currentTemp = (baseTemp + tempFluctuation).toFixed(1);
+            tempEl.textContent = `${currentTemp} °C`;
+
+            // 3. Output Quality (TDS - Total Dissolved Solids, PPM) - Should be very low for distilled water
+            // TDS of pure distilled water is typically < 5 PPM.
+            const currentTDS = Math.min(10, Math.round(Math.random() * 5) + 1); // 1 to 5 PPM is ideal
+            tdsEl.textContent = `${currentTDS} PPM`;
+            
+            // 4. Simulated Daily Yield (L/Day) - Dependent on intensity/temperature
+            const baseYield = 3.5;
+            const yieldFactor = currentTemp / 50; // Higher temp = higher yield
+            const currentYield = (baseYield * yieldFactor).toFixed(2);
+            yieldEl.textContent = `${currentYield} L/Day`;
+
+            // Change color based on TDS for dramatic effect
+            tdsEl.classList.remove('text-red-500', 'text-yellow-500', 'text-emerald-500');
+            if (currentTDS > 5) {
+                tdsEl.classList.add('text-red-500'); // Warning
+            } else if (currentTDS > 3) {
+                tdsEl.classList.add('text-yellow-500'); // Acceptable
+            } else {
+                tdsEl.classList.add('text-emerald-500'); // Excellent
+            }
+        }
+
+        // Run the simulation function every 2 seconds
+        window.onload = function() {
+            // Initial data load
+            generateSensorData();
+            
+            // Set up interval for real-time update
+            setInterval(generateSensorData, 2000);
+        }
+
+    </script>
+</body>
+</html>
